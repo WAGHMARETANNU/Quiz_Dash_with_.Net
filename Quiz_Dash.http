@@ -1,0 +1,6 @@
+@Quiz_Dash_HostAddress = http://localhost:5277
+
+GET {{Quiz_Dash_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
